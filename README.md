@@ -1,6 +1,6 @@
 # Sreeyuth Chowdary — Portfolio
 
-Personal portfolio website showcasing my work as a Software Developer and Computer Science student at Northwest Missouri State University.
+Personal portfolio website showcasing my work as a Software Engineer and Computer Science student at Northwest Missouri State University.
 
 ## Live Site
 
