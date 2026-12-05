@@ -1,5 +1,5 @@
 // Small JS helpers: typewriter, reveal on scroll, mobile nav toggle, year
-const roles = ["Software Developer.", "Computer Science Student.", "Learner."]
+const roles = ["Software Engineer.", "Computer Science Student.", "Learner."]
 let roleIdx = 0
 const roleEl = document.getElementById('role')
 const yearEl = document.getElementById('year')
